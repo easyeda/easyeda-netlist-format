@@ -10,8 +10,8 @@
 |------|------|
 | [easyeda-pro-netlist-format.md](easyeda-pro-netlist-format.md) | 网表格式规范（中文） |
 | [easyeda-pro-netlist-format-en.md](easyeda-pro-netlist-format-en.md) | 网表格式规范（English） |
-| [sample/easyeda-pro-netlist-sample-lite.enet](sample/easyeda-pro-netlist-sample-lite.enet) | 简单示例网表（3个元器件） |
-| [sample/easyeda-pro-netlist-sample-complex.enet](sample/easyeda-pro-netlist-sample-complex.enet) | 复杂示例网表（496个元器件，RK3566开发板） |
+| [example/easyeda-pro-netlist-example-lite.enet](example/easyeda-pro-netlist-example-lite.enet) | 简单示例网表（3个元器件） |
+| [example/easyeda-pro-netlist-example-complex.enet](example/easyeda-pro-netlist-example-complex.enet) | 复杂示例网表（496个元器件，RK3566开发板） |
 
 ## 格式概要
 

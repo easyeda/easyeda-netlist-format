@@ -2,7 +2,7 @@
 
 # EasyEDA Pro Netlist Format
 
-This repository provides the format specification and sample files for EasyEDA Pro schematic netlist files (`.enet`).
+This repository provides the format specification and example files for EasyEDA Pro schematic netlist files (`.enet`).
 
 ## Files
 
@@ -10,8 +10,8 @@ This repository provides the format specification and sample files for EasyEDA P
 |------|-------------|
 | [easyeda-pro-netlist-format-en.md](easyeda-pro-netlist-format-en.md) | Netlist format specification (English) |
 | [easyeda-pro-netlist-format.md](easyeda-pro-netlist-format.md) | Netlist format specification (中文) |
-| [sample/easyeda-pro-netlist-sample-lite.enet](sample/easyeda-pro-netlist-sample-lite.enet) | Simple sample netlist (3 components) |
-| [sample/easyeda-pro-netlist-sample-complex.enet](sample/easyeda-pro-netlist-sample-complex.enet) | Complex sample netlist (496 components, RK3566 dev board) |
+| [example/easyeda-pro-netlist-example-lite.enet](example/easyeda-pro-netlist-example-lite.enet) | Simple example netlist (3 components) |
+| [example/easyeda-pro-netlist-example-complex.enet](example/easyeda-pro-netlist-example-complex.enet) | Complex example netlist (496 components, RK3566 dev board) |
 
 ## Format Summary
 
