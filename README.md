@@ -26,6 +26,57 @@
 
 详细字段说明请参阅 [格式规范文档](easyeda-pro-netlist-format.md)。
 
+## 验证工具
+
+使用 `enet-format-verify.mjs` 脚本可以检测 `.enet` 文件是否符合格式规范，并输出详细错误报告。
+
+### 前置条件
+
+- [Node.js](https://nodejs.org/) >= 14
+
+### 使用方法
+
+```bash
+node enet-format-verify.mjs <file.enet>
+```
+
+### 示例
+
+```bash
+# 验证示例文件
+node enet-format-verify.mjs example/easyeda-pro-netlist-example-lite.enet
+
+# 验证自己的网表文件
+node enet-format-verify.mjs path/to/your-netlist.enet
+```
+
+### 输出说明
+
+验证通过时输出统计摘要：
+
+```
+Validating: example/easyeda-pro-netlist-example-lite.enet
+
+Result: PASS
+
+Summary:
+  Components: 3
+  Nets: 3
+  Track physics rules: 2
+```
+
+验证失败时输出错误列表，包含具体路径定位：
+
+```
+Validating: bad-netlist.enet
+
+Result: FAIL (2 errors)
+
+Errors:
+  [components.gge1.props.Designator] missing required property "Designator"
+  [designRule.trackPhysics.rule1.strokeValue.common] min (0.5) > default (0.2)
+```
+
 ## 相关链接
 
 - [嘉立创EDA专业版](https://pro.easyeda.com/)
